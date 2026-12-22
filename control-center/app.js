@@ -1,0 +1,1 @@
+"use strict";document.documentElement.dataset.eccState="gateway-offline";console.info("Emerald Control Center loaded. Authentication is disabled until server verification is configured.");
